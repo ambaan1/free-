@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Free Tickets Page!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px 60px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            max-width: 500px;
+            width: 90%;
+        }
+        h1 {
+            color: #E91E63; /* Pink */
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #333;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        #ticketButton {
+            background-color: #4CAF50; /* Green */
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.5em;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.1s;
+            font-weight: bold;
+        }
+        #ticketButton:hover {
+            background-color: #45a049;
+            transform: translateY(-2px);
+        }
+        #ticketButton:active {
+            transform: translateY(0);
+        }
+        #message {
+            margin-top: 30px;
+            font-size: 1.8em;
+            color: #FF9800; /* Orange */
+            font-weight: bold;
+            display: none; /* Initially hidden */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎉 Free Tickets Await! 🎉</h1>
+        <p>Click the button below to claim your exclusive, absolutely free tickets to... well, something amazing!</p>
+
+        <button id="ticketButton" onclick="showMessage()">
+            CLAIM YOUR FREE TICKET NOW!
+        </button>
+
+        <p id="message" lang="ml">
+            നോക്കി ഇരുന്നോ ഇപ്പൊ കിട്ടും
+        </p>
+    </div>
+
+    <script>
+        function showMessage() {
+            // Display the hidden message
+            document.getElementById('message').style.display = 'block';
+            
+            // Optionally, disable the button after one click
+            document.getElementById('ticketButton').disabled = true;
+            document.getElementById('ticketButton').innerText = 'Nice try!';
+        }
+    </script>
+
+</body>
+</html>
